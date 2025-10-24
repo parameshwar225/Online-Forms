@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Creator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <h1>Create a New Form</h1>
+    <button id="createNewFormBtn">Create New Form</button>
+  </nav>
+  <main>
+    <section id="form-builder">
+      <input id="formTitle" type="text" placeholder="Form Title" />
+      <textarea id="formDescription" placeholder="Form Description"></textarea>
+      <div id="questions"></div>
+      <button id="addQuestionBtn">+ Add Question</button>
+      <button id="saveFormBtn">Save Form</button>
+      <button id="goToFill">Go to Fill Form</button>
+      <div id="linkContainer" style="display:none;">
+        <input type="text" id="shareableLink" readonly />
+        <button id="copyLinkBtn">Copy Link</button>
+    </div>
+    <button id="createNewFormBtn">Create New Form</button>
+
+    </section>
+  </main>
+  <script src="create-form.js"></script>
+</body>
+</html>

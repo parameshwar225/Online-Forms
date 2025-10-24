@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+  margin: 0;
+}
+
+nav {
+  background: #4a90e2;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+nav button#createNewFormBtn {
+  position: absolute;
+  right: 20px;
+  top: 12px;
+  background-color: #673ab7;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+nav button#createNewFormBtn:hover {
+  background-color: #512da8;
+}
+
+#form-builder {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#formTitle, #formDescription {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+#formDescription {
+  height: 80px;
+  resize: vertical;
+}
+
+.question-block {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.question-block input[type="text"],
+.question-block select {
+  width: calc(100% - 120px);
+  margin-bottom: 10px;
+  padding: 7px;
+  font-size: 14px;
+}
+
+.question-block label {
+  margin-left: 10px;
+  font-weight: normal;
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+}
+
+.options-container {
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.options-list .option-block {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.options-list .option-block input[type="text"] {
+  width: 90%;
+  padding: 6px;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.options-list .option-block button {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+button {
+  background-color: #4a90e2;
+  border: none;
+  padding: 10px 14px;
+  margin: 5px 5px 0 0;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #357ABD;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fill Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav><h1>Fill the Form</h1></nav>
+  <main>
+    <section id="form-fill">
+      <div id="formTitle" class="form-title"></div>
+      <div id="formDescription" class="form-description"></div>
+      <form id="fillForm"></form>
+      <button id="submitBtn">Submit</button>
+    </section>
+    <section id="responseSection" style="display:none;">
+      <h2>Thank you for submitting!</h2>
+      <div id="responseSummary"></div>
+      <button id="backToFill">Fill Another Response</button>
+      <button id="createNewFormBtn" style="position: fixed; top: 15px; right: 15px; z-index: 1000; padding: 8px 12px; font-weight: bold; cursor: pointer;">Create New Form</button>
+
+    </section>
+  </main>
+
+  <script src="fill-form.js"></script>
+</body>
+</html>
